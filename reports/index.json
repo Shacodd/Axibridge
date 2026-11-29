@@ -9,6 +9,55 @@
   },
   "entries": [
     {
+      "id": "20261128-211047-vf2d",
+      "title": "Shacodd The Sly",
+      "commanders": [
+        "Shacodd The Sly"
+      ],
+      "guild": {
+        "id": "50EB7D7E-A6C9-F111-BB0A-0225ACD401EB",
+        "name": "Reprieve From The Mist War",
+        "tag": "RPRV"
+      },
+      "dateStart": "2026-11-29T03:10:47.000Z",
+      "dateEnd": "2026-11-29T04:37:36.067Z",
+      "dateLabel": "11/28/2026, 9:10:47 PM - 11/28/2026, 10:37:36 PM",
+      "url": "https://Shacodd.github.io/Axibridge/?report=20261128-211047-vf2d",
+      "publishedBy": "Shacodd",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Aetherblade Hideout",
+            "value": 4,
+            "color": "#64748b"
+          },
+          {
+            "name": "Xunlai Jade Junkyard",
+            "value": 2,
+            "color": "#64748b"
+          },
+          {
+            "name": "Harvest Temple",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Temple of Febe",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Gorseval the Multifarious",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 1
+      }
+    },
+    {
       "id": "20261124-212128-u27z",
       "title": "Shacodd Soulspeaker",
       "commanders": [
