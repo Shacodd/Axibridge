@@ -9,6 +9,50 @@
   },
   "entries": [
     {
+      "id": "20261210-210511-6qup",
+      "title": "Shacodd The Sly",
+      "commanders": [
+        "Shacodd The Sly"
+      ],
+      "guild": {
+        "id": "50EB7D7E-A6C9-F111-BB0A-0225ACD401EB",
+        "name": "Reprieve From The Mist War",
+        "tag": "RPRV"
+      },
+      "dateStart": "2026-12-11T03:05:11.000Z",
+      "dateEnd": "2026-12-11T04:36:19.115Z",
+      "dateLabel": "12/10/2026, 9:05:11 PM - 12/10/2026, 10:36:19 PM",
+      "url": "https://Shacodd.github.io/Axibridge/?report=20261210-210511-6qup",
+      "publishedBy": "Shacodd",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Ura",
+            "value": 5,
+            "color": "#64748b"
+          },
+          {
+            "name": "Harvest Temple",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Temple of Febe",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Gorseval the Multifarious",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 61
+      }
+    },
+    {
       "id": "20261208-210735-geqj",
       "title": "Shacodd The Sly",
       "commanders": [
