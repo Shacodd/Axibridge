@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261212-212726-pnly",
+      "title": "Shac Odd",
+      "commanders": [
+        "Shac Odd"
+      ],
+      "guild": {
+        "id": "50EB7D7E-A6C9-F111-BB0A-0225ACD401EB",
+        "name": "Reprieve From The Mist War",
+        "tag": "RPRV"
+      },
+      "dateStart": "2026-12-13T03:27:26.000Z",
+      "dateEnd": "2026-12-13T03:55:18.661Z",
+      "dateLabel": "12/12/2026, 9:27:26 PM - 12/12/2026, 9:55:18 PM",
+      "url": "https://Shacodd.github.io/Axibridge/?report=20261212-212726-pnly",
+      "publishedBy": "Shacodd",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Deimos",
+            "value": 3,
+            "color": "#64748b"
+          },
+          {
+            "name": "Samarog",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Mursaat Overseer",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 84
+      }
+    },
+    {
       "id": "20261210-210511-6qup",
       "title": "Shacodd The Sly",
       "commanders": [
