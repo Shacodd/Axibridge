@@ -9,6 +9,65 @@
   },
   "entries": [
     {
+      "id": "20261217-210521-nw3x",
+      "title": "Shac Odd",
+      "commanders": [
+        "Shac Odd"
+      ],
+      "guild": {
+        "id": "50EB7D7E-A6C9-F111-BB0A-0225ACD401EB",
+        "name": "Reprieve From The Mist War",
+        "tag": "RPRV"
+      },
+      "dateStart": "2026-12-18T03:05:21.000Z",
+      "dateEnd": "2026-12-18T04:17:12.598Z",
+      "dateLabel": "12/17/2026, 9:05:21 PM - 12/17/2026, 10:17:12 PM",
+      "url": "https://Shacodd.github.io/Axibridge/?report=20261217-210521-nw3x",
+      "publishedBy": "Shacodd",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Dhuum",
+            "value": 2,
+            "color": "#64748b"
+          },
+          {
+            "name": "Cosmic Observatory",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Conjured Amalgamate",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Harvest Temple",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Old Lion's Court",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Deimos",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Cairn",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 64
+      }
+    },
+    {
       "id": "20261215-210837-kd6k",
       "title": "Shac Odd",
       "commanders": [
