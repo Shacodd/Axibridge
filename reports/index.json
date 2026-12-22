@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261221-203915-z64g",
+      "title": "Meester Dopie",
+      "commanders": [
+        "Meester Dopie"
+      ],
+      "guild": {
+        "id": "F4609D7E-D4D8-F111-BB23-12CF7DDA4ADF",
+        "name": "Dopies Tower",
+        "tag": "DPTW"
+      },
+      "dateStart": "2026-12-22T02:39:15.000Z",
+      "dateEnd": "2026-12-22T03:38:26.047Z",
+      "dateLabel": "12/21/2026, 8:39:15 PM - 12/21/2026, 9:38:26 PM",
+      "url": "https://Shacodd.github.io/Axibridge/?report=20261221-203915-z64g",
+      "publishedBy": "Shacodd",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 20,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 9,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 8,
+        "avgEnemySize": 18
+      }
+    },
+    {
       "id": "20261220-201702-bz04",
       "title": "Mina Nina, Tower Guard Yonn",
       "commanders": [
