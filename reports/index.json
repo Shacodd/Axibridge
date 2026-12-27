@@ -5,9 +5,48 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.37.0"
   },
   "entries": [
+    {
+      "id": "20261226-210416-w2iv",
+      "title": "Shac Odd",
+      "commanders": [
+        "Shac Odd"
+      ],
+      "guild": {
+        "id": "50EB7D7E-A6C9-F111-BB0A-0225ACD401EB",
+        "name": "Reprieve From The Mist War",
+        "tag": "RPRV"
+      },
+      "dateStart": "2026-12-27T03:04:16.000Z",
+      "dateEnd": "2026-12-27T03:19:34.421Z",
+      "dateLabel": "12/26/2026, 9:04:16 PM - 12/26/2026, 9:19:34 PM",
+      "url": "https://Shacodd.github.io/Axibridge/?report=20261226-210416-w2iv",
+      "publishedBy": "Shacodd",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Cardinal Sabir",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Matthias Gabrel",
+            "value": 1,
+            "color": "#64748b"
+          },
+          {
+            "name": "Super Kodan Brothers",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 9,
+        "avgEnemySize": 17
+      }
+    },
     {
       "id": "20261222-210345-7zv0",
       "title": "Shac Odd",
