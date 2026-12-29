@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261228-202046-kq5v",
+      "title": "Meester Dopie",
+      "commanders": [
+        "Meester Dopie"
+      ],
+      "guild": {
+        "id": "F4609D7E-D4D8-F111-BB23-12CF7DDA4ADF",
+        "name": "Dopies Tower",
+        "tag": "DPTW"
+      },
+      "dateStart": "2026-12-29T02:20:46.000Z",
+      "dateEnd": "2026-12-29T03:25:44.744Z",
+      "dateLabel": "12/28/2026, 8:20:46 PM - 12/28/2026, 9:25:44 PM",
+      "url": "https://Shacodd.github.io/Axibridge/?report=20261228-202046-kq5v",
+      "publishedBy": "Shacodd",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 37,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 40
+      }
+    },
+    {
       "id": "20261227-201659-z4qm",
       "title": "Meester Dopie",
       "commanders": [
