@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.0"
+    "version": "3.38.0"
   },
   "entries": [
+    {
+      "id": "20261230-213639-o6u7",
+      "title": "Dohpish",
+      "commanders": [
+        "Dohpish"
+      ],
+      "guild": {
+        "id": "F4609D7E-D4D8-F111-BB23-12CF7DDA4ADF",
+        "name": "Dopies Tower",
+        "tag": "DPTW"
+      },
+      "dateStart": "2026-12-31T03:36:39.000Z",
+      "dateEnd": "2026-12-31T04:24:14.924Z",
+      "dateLabel": "12/30/2026, 9:36:39 PM - 12/30/2026, 10:24:14 PM",
+      "url": "https://Shacodd.github.io/Axibridge/?report=20261230-213639-o6u7",
+      "publishedBy": "Shacodd",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 27,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 7,
+        "avgEnemySize": 33
+      }
+    },
     {
       "id": "20261229-211747-brbv",
       "title": "Shac Odd",
