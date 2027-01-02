@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20270101-201018-etqc",
+      "title": "Do Pie",
+      "commanders": [
+        "Do Pie"
+      ],
+      "guild": {
+        "id": "F4609D7E-D4D8-F111-BB23-12CF7DDA4ADF",
+        "name": "Dopies Tower",
+        "tag": "DPTW"
+      },
+      "dateStart": "2027-01-02T02:10:18.000Z",
+      "dateEnd": "2027-01-02T03:08:30.611Z",
+      "dateLabel": "1/1/2027, 8:10:18 PM - 1/1/2027, 9:08:30 PM",
+      "url": "https://Shacodd.github.io/Axibridge/?report=20270101-201018-etqc",
+      "publishedBy": "Shacodd",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 37,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 5,
+        "avgEnemySize": 56
+      }
+    },
+    {
       "id": "20261231-210729-h2d9",
       "title": "Shac Odd",
       "commanders": [
